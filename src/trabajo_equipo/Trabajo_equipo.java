@@ -18,13 +18,16 @@ public class Trabajo_equipo {
         b = scan.nextInt();
         
         System.out.println("¿Que operación deseas hacer? (+ - * /)");
-        operacion = scan.nextLine();
+        operacion = scan.next();
+        operacion.trim();
         
         switch (operacion){
-            case "+":  System.out.print("La suma de "+a+" + "+b+" es: "+ basica.Suma(a,b));
-            case "-":  System.out.print("La resta de "+a+" - "+b+" es: "+ basica.Resta(a,b));
-            case "*":  System.out.print("La multiplicación de "+a+" * "+b+" es: "+ avanzada.Multi(a,b));
-            case "/":  System.out.print("La división de "+a+" / "+b+" es: "+ avanzada.Div(a,b));
+            case "+":  System.out.println("La suma de "+a+" + "+b+" es: "+ basica.Suma(a,b)); break;
+            case "-":  System.out.println("La resta de "+a+" - "+b+" es: "+ basica.Resta(a,b));break;
+            case "*":  System.out.println("La multiplicación de "+a+" * "+b+" es: "+ avanzada.Multi(a,b));break;
+            case "/":  System.out.println("La división de "+a+" / "+b+" es: "+ avanzada.Div(a,b));break;
+            
+            default: System.out.println("Valor incorrecto");
         }
     }
     
